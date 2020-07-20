@@ -1,4 +1,4 @@
-# Getting started
+
 ## Landing page:
  First page will be more like a showcase page, with links like About Signup Sign in,etc.
 ### Sign up
